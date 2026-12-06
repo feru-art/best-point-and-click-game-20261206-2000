@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Moonseed Post</title>
+  <link rel="stylesheet" href="styles/rooftop-scene.css">
+</head>
+<body>
+  <main id="game-shell" aria-label="The Moonseed Post point and click game">
+    <section id="scene-wrap">
+      <canvas id="painted-scene" width="1280" height="720" aria-label="Painted rooftop post office at dawn"></canvas>
+      <div id="hotspot-layer" aria-label="Usable places"></div>
+      <div id="cursor-tip" role="status" aria-live="polite"></div>
+      <header id="objective-bar">
+        <strong id="game-title">The Moonseed Post</strong>
+        <span id="objective-text">Deliver the sealed letter before dawn.</span>
+      </header>
+      <section id="dialogue-panel" aria-label="Dialogue">
+        <p id="dialogue-speaker">Sela</p>
+        <p id="dialogue-line">The moths are restless, Nara. The gate stays shut until they are fed.</p>
+        <div id="dialogue-choices" aria-label="Dialogue choices"></div>
+      </section>
+      <section id="inventory-strip" aria-label="Inventory"></section>
+      <button id="restart-button" type="button">Restart</button>
+    </section>
+  </main>
+  <script type="module" src="scripts/start-game.js"></script>
+</body>
+</html>
